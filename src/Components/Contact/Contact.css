@@ -1,0 +1,66 @@
+.contact-form{
+    padding: 0 1rem 0 3rem;
+    display: flex;
+    height: 80vh;
+    margin-top: 4rem;
+}
+
+.awsome>:nth-child(1){
+    color: var(--black);
+    font-weight: bold;
+    font-size: 3rem;
+}
+
+.awsome>:nth-child(3){
+    font-size: 3rem;
+    color: var(--orange);
+    font-weight: bold;
+}
+
+.c-right{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    flex: 1;
+}
+.c-right>form{
+    display: flex;
+    flex-direction: column;
+    gap:2rem;
+    align-items: center;
+    width: 30rem;
+    position :relative;
+}
+
+.c-right .user{
+    width: 28rem;
+    height: 2.5rem;
+    padding: 0.5em;
+    outline: none;
+    border: 2px solid var(--orange);
+    border-radius: 8px;
+    font-size: 16px;
+}
+textarea{
+   height: 8rem!important;
+
+}
+/* .c-blur1{
+    top: 1rem;
+    left: 8rem;
+    z-index: 2;
+
+    
+} */
+.c-blur1 {
+    position: absolute;
+    top: 1rem;
+    left: 8rem;
+    pointer-events: none;   /* 🔥 This fixes the click issue */
+}
+
+.button {
+    position: relative;
+    z-index: 2;
+    cursor: pointer;
+}

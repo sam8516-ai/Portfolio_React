@@ -1,0 +1,100 @@
+.certificates {
+    padding: 0 3rem 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 80vh;
+    margin-top: 6rem;
+    margin-bottom: 8rem;
+}
+
+.certificates-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.certificates-header span:nth-child(1) {
+    color: var(--black);
+    font-size: 3.5rem;
+    font-weight: bold;
+}
+
+.certificates-header .highlight {
+    color: var(--orange);
+    font-size: 3.5rem;
+    font-weight: bold;
+}
+
+.certificates-subtitle {
+    color: var(--gray);
+    font-size: 1.1rem;
+    margin-top: 1rem;
+    max-width: 500px;
+}
+
+/* Slider */
+.certificates-slider {
+    width: 100%;
+    padding: 1rem 0 3rem 0;
+    position: relative;
+}
+
+.certificates-slider .swiper-slide {
+    width: 350px;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    padding-bottom: 1rem;
+}
+
+/* Fixed Card Size */
+.certificate-card {
+    width: 100%;
+    height: 100%;
+    min-height: 280px;
+}
+
+/* Radio Button Style Pagination - Below the cards */
+.certificates-slider .swiper-pagination-bullets {
+    bottom: 0;
+    margin-top: 2rem;
+}
+
+.certificates-slider .swiper-pagination-bullet {
+    width: 14px;
+    height: 14px;
+    background: var(--gray);
+    opacity: 0.5;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.certificates-slider .swiper-pagination-bullet::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 8px;
+    height: 8px;
+    background: white;
+    border-radius: 50%;
+    opacity: 0;
+    transition: all 0.3s ease;
+}
+
+.certificates-slider .swiper-pagination-bullet-active {
+    background: var(--orange);
+    opacity: 1;
+    transform: scale(1.2);
+    box-shadow: 0 0 10px rgba(252, 166, 31, 0.5);
+}
+
+.certificates-slider .swiper-pagination-bullet-active::before {
+    opacity: 1;
+}
+
